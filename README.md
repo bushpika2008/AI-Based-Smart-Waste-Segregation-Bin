@@ -93,6 +93,17 @@ The project follows the below workflow:
 - Ultrasonic sensors for waste-level monitoring.
 - LCD display for classification results.
 - IoT-based waste monitoring system.
+  
+## 📂 Dataset
+
+The dataset used in this project consists of images from two waste categories:
+
+- **Biodegradable Waste**
+- **Non-Biodegradable Waste**
+
+These images are used to train the CNN model for accurate waste classification.
+
+https://drive.google.com/drive/folders/1pG-jk3qIQdo75c8W3AUzpc_KGw47N6Vh?usp=sharing
 
 ## 👩‍💻 Project Team
 
